@@ -6,7 +6,7 @@ There are data-logger for those microinverters available in the market, but they
 * expensive (> 500€)
 * logging to external portals (currently there are people struggling with insolvent portal-providers)
 * not using the full functionality (e.g. power-reduction)
-* closed source - therefore hard to integrate into existing house-control Systems
+* closed source - therefore hard to integrate into existing house-control-systems
 
-I also could not find any open-source solutions, I guess because it´s a very special  product and the protocol to communicate with the inverters is not published. 
+I also could not find any open-source solutions, I guess this is because it´s a very special  product and the protocol to communicate with the inverters is not published. 
 There is a Java-application available from AEConversion (called AESolar), this is the source of re-engineering this communication protocol, which is implemented in AECLogger.
