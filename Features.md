@@ -10,3 +10,7 @@ There are data-logger for those microinverters available in the market, but they
 
 I also could not find any open-source solutions, I guess this is because it´s a very special  product and the protocol to communicate with the inverters is not published. 
 There is a Java-application available from AEConversion (called AESolar), this is the source of re-engineering this communication protocol, which is implemented in AECLogger.
+
+The program is designed for small Linux-boards, with limited CPU und memory.  It has a small footprint, has no special library dependencies (only Standard C and zlib). The webserver is part of the Programm using JavaScript and HTML5 functionalities - for the presentation of the graphs the free Version of Canvas.js is used. installation and setup is straightforward and pretty simple.
+
+**The webinterface works only on current version of modern browers (HTML5) tested IE, Chrome, Firefox.**
