@@ -12,6 +12,5 @@ I also could not find any open-source solutions, I guess this is because it´s a
 There is a Java-application available from AEConversion (called AESolar), this is the source of re-engineering this communication protocol, which is implemented in AECLogger.
 
 The program is designed for small Linux-boards, with limited CPU und memory.  It has a small footprint and no special library dependencies - only standard C and zlib (web-data is transfered compressed for efficiency). The webserver is part of the Programm using JavaScript and HTML5 functionalities. The graphs are created using the non-commercial version of [Canvas.js](http://canvasjs.com/) - pure JavaScript. 
-Installation and setup of the program is straightforward and pretty simple.
 
 **The webinterface works only on current version of modern browers (HTML5) tested IE, Chrome, Firefox.**
