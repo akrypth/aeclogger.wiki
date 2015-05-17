@@ -29,7 +29,7 @@ Unpack the downloaded master archive
 
    tar -xzf master
 
-this will create a subdirectory `akrypth-aeclogger-something`. (check with `ls -la `) Change to that directory `cd akrypth-aeclogger-something`.
+this will create a subdirectory `akrypth-aeclogger-'something'`. (check the 'something' with `ls -la ` and place the correct name in the following steps !). Change to that directory `cd akrypth-aeclogger-'something'`.
 
 Compile the code:
 
@@ -38,3 +38,15 @@ Compile the code:
     strip  --strip-unneeded  aeclogger
 
 Done !
+
+Now let´s cleanup:
+
+    cp aeclogger ../
+    cp html.inc ../
+    cp logo.gif ../
+
+That´s all we need, so
+
+    cd ../
+    rm -r akrypth-master-something
+    
