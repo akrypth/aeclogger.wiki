@@ -2,7 +2,7 @@ To use AECLogger, you have to compile the C-program on you linux-board. Most of 
 
 *For making things easier, you should do all step as root, if you don´t want to (for whatever reason) place sudo before each command*
 
-
+<br>
 ###Setup the environment
 
 First of all create a directory, where you want to place the AECLogger - this is our working directory for the next steps e.g.:
@@ -25,7 +25,7 @@ Install zlib (compression-library - usually already installed) + zip-utilities +
     apt-get install zlib1g zlib1g-dev gzip unzip wget
 
 
-
+<br>
 ###Compile the code
 
 Next step is to get the source from Github. To avoid installing the complete git-package we just download the source:
@@ -58,7 +58,7 @@ That´s all we need, so
     rm -r akrypth-master-'something'
     
 
-
+<br>
 ###Get canvas.js
 
 We also need the Javascript-Library from canvasjs.com for showing the charts in the AECLogger-webinterface
