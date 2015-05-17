@@ -1,5 +1,7 @@
 To use AECLogger, you have to compile the C-program on you linux-board. Most of the linux-images used for RaspberryPI & Co. already include the necessary packages for compiling the program, nevertheless, these are the steps to check (or setup the environment) : 
 
+*For making things easier, you should do all step as root, if you don´t want to (for whatever reason) place sudo before each command*
+
 First of all create a directory, where you want to place the AECLogger - this is our working directory for the next steps e.g.:
 
     mkdir /home/root/aeclogger
