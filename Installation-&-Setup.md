@@ -20,9 +20,9 @@ Install build-essential (compiler, linker ....)
 
     apt-get install build-essential
 
-Install zlib (compression-library - usually already installed) + utilities
+Install zlib (compression-library - usually already installed) + zip-utilities + wget
 
-    apt-get install zlib1g zlib1g-dev gzip unzip
+    apt-get install zlib1g zlib1g-dev gzip unzip wget
 
 
 ###Compile the code
@@ -30,8 +30,6 @@ Install zlib (compression-library - usually already installed) + utilities
 Next step is to get the source from Github. To avoid installing the complete git-package we just download the source:
 
     wget --no-check-certificate https://github.com/akrypth/aeclogger/tarball/master
-
-If wget is not already installed on your machine enter `apt-get install wget` and redo the above step
 
 Unpack the downloaded **master** archive
 
