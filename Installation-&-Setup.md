@@ -2,6 +2,9 @@ To use AECLogger, you have to compile the C-program on you linux-board. Most of 
 
 *For making things easier, you should do all step as root, if you don´t want to (for whatever reason) place sudo before each command*
 
+
+###Setup the environment
+
 First of all create a directory, where you want to place the AECLogger - this is our working directory for the next steps e.g.:
 
     mkdir /home/root/aeclogger
@@ -17,9 +20,12 @@ Install build-essential (compiler, linker ....)
 
     apt-get install build-essential
 
-Install zlib (compression-library - usually already installed)
+Install zlib (compression-library - usually already installed) + utilities
 
-    apt-get install zlib1g zlib1g-dev
+    apt-get install zlib1g zlib1g-dev gzip unzip
+
+
+###Compile the code
 
 Next step is to get the source from Github. To avoid installing the complete git-package we just download the source:
 
@@ -33,7 +39,7 @@ Unpack the downloaded **master** archive
 
 this will create a subdirectory `akrypth-aeclogger-'something'`. (check the 'something' with `ls -la ` and place the correct name in the following steps !). Change to that directory `cd akrypth-aeclogger-'something'`.
 
-Compile the code (each step takes jsut some seconds):
+Compile the code (each step takes just some seconds):
 
     gcc -O2 -c -Wno-unused-result -o main.o main.c
     gcc -O2 -o aeclogger main.o  -lz
@@ -50,8 +56,11 @@ Now let´s cleanup:
 That´s all we need, so
 
     cd ../
-    rm -r akrypth-master-something
+    rm -r akrypth-master-'something'
     
+
+###Get canvas.js
+
 We also need the Javascript-Library from canvasjs.com for showing the charts in the AECLogger-webinterface
 
      wget http://canvasjs.com/wp-content/uploads/misc/temp/canvasjs-1.6.2.zip
