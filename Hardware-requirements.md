@@ -16,7 +16,7 @@ you should see something like
     [3810919.134788] usb 2-1.2: FTDI USB Serial Device converter now attached to ttyUSB5
 
 
-the device has be recognized and attached to */dev/ttyUSB5* - this information is relevant for configuring the AECLogger -> see Installation & Setup 
+the device has be recognized and attached to **/dev/ttyUSB5** - this information is relevant for configuring the AECLogger -> see Installation & Setup 
 
 to be continued ...
 
