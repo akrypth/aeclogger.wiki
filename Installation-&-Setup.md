@@ -24,3 +24,17 @@ Next step is to get the source from Github. To avoid installing the complete git
     wget --no-check-certificate https://github.com/akrypth/aeclogger/tarball/master
 
 If wget is not already installed on your machine enter `apt-get install wget` and redo the above step
+
+Unpack the downloaded master archive
+
+   tar -xzf master
+
+this will create a subdirectory `akrypth-aeclogger-something`. (check with `ls -la `) Change to that directory `cd akrypth-aeclogger-something`.
+
+Compile the code:
+
+    gcc -O2 -c -Wno-unused-result -o main.o main.c
+    gcc -O2 -o aeclogger main.o  -lz
+    strip  --strip-unneeded  aeclogger
+
+Done !
