@@ -63,7 +63,7 @@ We also need the Javascript-Library from canvasjs.com for showing the charts in 
 
      wget http://canvasjs.com/wp-content/uploads/misc/temp/canvasjs-1.6.2.zip
 
-[Remark: get the link of the current version from canvasjs.com (the free version)]
+*Remark: get the link of the current version from canvasjs.com (the free version)*
 
 We only need one file from the archive:
 
