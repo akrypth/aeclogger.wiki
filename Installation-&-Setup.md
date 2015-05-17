@@ -27,9 +27,9 @@ Next step is to get the source from Github. To avoid installing the complete git
 
 If wget is not already installed on your machine enter `apt-get install wget` and redo the above step
 
-Unpack the downloaded master archive
+Unpack the downloaded **master** archive
 
-   tar -xzf master
+    tar -xzf master
 
 this will create a subdirectory `akrypth-aeclogger-'something'`. (check the 'something' with `ls -la ` and place the correct name in the following steps !). Change to that directory `cd akrypth-aeclogger-'something'`.
 
