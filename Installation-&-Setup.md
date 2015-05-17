@@ -25,6 +25,7 @@ Install zlib (compression-library - usually already installed) + zip-utilities +
     apt-get install zlib1g zlib1g-dev gzip unzip wget
 
 
+
 ###Compile the code
 
 Next step is to get the source from Github. To avoid installing the complete git-package we just download the source:
@@ -56,6 +57,7 @@ That´s all we need, so
     cd ../
     rm -r akrypth-master-'something'
     
+
 
 ###Get canvas.js
 
