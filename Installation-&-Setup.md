@@ -33,7 +33,7 @@ Unpack the downloaded **master** archive
 
 this will create a subdirectory `akrypth-aeclogger-'something'`. (check the 'something' with `ls -la ` and place the correct name in the following steps !). Change to that directory `cd akrypth-aeclogger-'something'`.
 
-Compile the code:
+Compile the code (each step takes jsut some seconds):
 
     gcc -O2 -c -Wno-unused-result -o main.o main.c
     gcc -O2 -o aeclogger main.o  -lz
