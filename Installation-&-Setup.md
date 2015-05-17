@@ -50,3 +50,24 @@ That´s all we need, so
     cd ../
     rm -r akrypth-master-something
     
+We also need the Javascript-Library from canvasjs.com for showing the charts in the AECLogger-webinterface
+
+     wget http://canvasjs.com/wp-content/uploads/misc/temp/canvasjs-1.6.2.zip
+
+[Remark: get the link of the current version from canvasjs.com (the free version)]
+
+We only need one file from the archive:
+
+    unzip canvasjs-1.6.2.zip canvasjs.min.js
+    rm canvas.js-1.6.2.zip
+    gzip canvasjs.min.js
+
+If everything worked fine till, now you should have
+
+    aeclogger
+    logo.gif
+    canvasjs.min.js.gz
+    html.inc
+
+in your directory.
+
