@@ -49,6 +49,7 @@ Done !
 Now let´s cleanup:
 
     cp aeclogger ../
+    cp aeclogger.ini ../
     cp html.inc ../
     cp logo.gif ../
 
@@ -76,6 +77,7 @@ We only need one file from the archive:
 If everything worked fine till, now you should have
 
     aeclogger
+    aeclogger.ini 
     logo.gif
     canvasjs.min.js.gz
     html.inc
