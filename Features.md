@@ -25,11 +25,12 @@ View per inverter:
 
 Detail / config-info per inverter: 
 
-<p align="Center"><img src="https://cloud.githubusercontent.com/assets/11571481/7700288/e8a4007a-fe1d-11e4-973c-33e7df00cfb2.jpg" width="550"></p>
+<p align="Center"><img src="https://cloud.githubusercontent.com/assets/11571481/7700292/ece1cdd4-fe1d-11e4-8b7d-1f581461a97a.jpg" width="550"></p>
 
 Status / error page per inverter: 
 
-<p align="Center"><img src="https://cloud.githubusercontent.com/assets/11571481/7700292/ece1cdd4-fe1d-11e4-8b7d-1f581461a97a.jpg" width="550"></p>
+<p align="Center"><img src="https://cloud.githubusercontent.com/assets/11571481/7700288/e8a4007a-fe1d-11e4-973c-33e7df00cfb2.jpg" width="550"></p>
+
 
 
 Log-analysis / -export:
