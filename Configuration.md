@@ -67,7 +67,7 @@ this value can be set, if the power of an inverter shall be reduced by Default
 
     inverterreduce_0=240
 
-**schuecoid_x 
+**schuecoid_x**
 
 this a a bit special, per default all AEConversion-inverters have the same Schueco/KACO -ID - with this Parameter the schueco-id is set to this value on program-startup, this value is stored in the permanent memory of the inverter, so after setting this parameter once you can place a comment-sign before it.  
 
